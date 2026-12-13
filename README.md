@@ -70,6 +70,10 @@ to build the solution.
 
 # News and noteworthy
 
+v1.2.6 - work in progress
+* Requires at least ph-commons 12.9.2
+* Added the new class `CPeppolOmVersion` in `peppol-om-tdd` with the constants `BUILD_VERSION` and `BUILD_TIMESTAMP`, read from the build-time generated `peppol-om-version.properties`
+
 v1.2.5 - 2026-11-15
 * Requires at least ph-commons 12.7.1
 * Updated to ph-ubl 10.3.0 and ph-schematron 10.3.2

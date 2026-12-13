@@ -71,6 +71,10 @@ Fixed values applied by the builder by default:
 
 `build()` returns `null` (not an exception) when `isEveryRequiredFieldSet` fails; errors are logged.
 
+## Runtime version
+
+The library version is available at runtime via `com.helger.peppol.om.tdd.CPeppolOmVersion.BUILD_VERSION` (and `BUILD_TIMESTAMP`), read via ph-commons `BuildVersionInfo` from `peppol-om-tdd/src/main/resources/peppol-om-version.properties`, which Maven filters (`${project.version}`, `${maven.build.timestamp}`). The `peppol-om-tdd` POM filters `*.properties` resources only - do not add other `.properties` files there containing `${...}` that must stay literal.
+
 ## Specification Updates
 
 When pulling a new release from the OpenPeppol docs site:
